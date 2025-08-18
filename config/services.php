@@ -34,5 +34,13 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'openrouter' => [
+        'base_url' => env('OPENROUTER_BASE_URL', 'https://openrouter.ai/api/v1'),
+        'api_key'  => env('OPENROUTER_API_KEY'),
+        'site_url' => env('OPENROUTER_SITE_URL', 'http://localhost'),
+        'app_name' => env('OPENROUTER_APP_NAME', 'AI Summarizer'),
+        'model'    => env('OPENROUTER_DEFAULT_MODEL', 'deepseek/deepseek-chat-v3-0324:free'),
+    ],
+
 
 ];
